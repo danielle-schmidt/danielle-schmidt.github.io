@@ -1,5 +1,5 @@
 import { Layout } from "../../layout";
-import danielleHeadshot from "../../assets/homephoto2.jpg";
+import danielleHeadshot from "../../assets/headshot_2025.jpg";
 
 import "./home.css";
 
